@@ -1,0 +1,34 @@
+# Virtual environment
+venv/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files (large binaries)
+*.h5
+
+# Image files (optional, if you don’t want to upload datasets)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+
+# Dataset archives
+*.zip
+*.tar
+*.gz
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
