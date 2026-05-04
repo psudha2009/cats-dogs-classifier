@@ -1,5 +1,3 @@
-Here’s a **full README.md file** with all the information neatly organized. You can copy‑paste this directly into your GitHub repository:
-
 ```markdown
 # 🐱🐶 Cats vs Dogs Classifier
 
